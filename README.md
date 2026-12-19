@@ -8,7 +8,7 @@
 
 Use Symfony Validator attributes for local VAT, GST and EORI checks. Add explicit registration checks to a checkout group and inject the [PHP SDK](https://github.com/avatcado/avatcado-php) client into application services.
 
-**Release status** · The first Packagist release is in preparation. Use [the development instructions](CONTRIBUTING.md) for a checkout with a verified PHP SDK archive. After publication install with `composer require avatcado/symfony-bundle:^0.1`.
+Run `composer require 'avatcado/symfony-bundle:^0.1'` in your Symfony project. Use [the development instructions](CONTRIBUTING.md) to test a local PHP SDK archive.
 
 | Symfony | Tested PHP versions | PHP SDK |
 | --- | --- | --- |
