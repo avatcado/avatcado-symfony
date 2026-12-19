@@ -1,5 +1,7 @@
 # Avatcado for Symfony
 
+<img src="https://www.avatcado.com/logo-512.png" width="64" height="64" alt="" />
+
 [![CI](https://github.com/avatcado/avatcado-symfony/actions/workflows/ci.yml/badge.svg)](https://github.com/avatcado/avatcado-symfony/actions/workflows/ci.yml)
 ![Symfony](https://img.shields.io/badge/Symfony-6.4%20to%208.2-24292f)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
