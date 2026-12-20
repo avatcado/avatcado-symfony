@@ -35,7 +35,7 @@
         "ext-zip": "*",
         "symfony/framework-bundle": "~6.4.0 || ~7.4.0 || ~8.1.0 || ~8.2.0",
         "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^12.5",
+        "phpunit/phpunit": "^13.5",
         "squizlabs/php_codesniffer": "^4.0"
     },
     "autoload": {
